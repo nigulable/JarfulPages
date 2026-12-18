@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jarful: Baby- &amp; Kindertagebuch</title>
+<meta name="description" content="Das Tagebuch für Eltern: einsprechen statt tippen. Privat, auf deinem iPhone.">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<style>
+  :root { --navy: #1F2A44; --deep: #171F36; --cream: #F5EEDC; --amber: #EBA63F; --muted: #B8BDD0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--navy); color: var(--cream); font: 18px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  html[lang="de"] [lang="en"], html[lang="en"] [lang="de"] { display: none !important; }
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+  a { color: var(--amber); }
+  h1, h2, h3 { line-height: 1.2; margin: 0 0 .6rem; }
+  h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); letter-spacing: -.02em; }
+  h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); text-align: center; }
+  h3 { font-size: 1.2rem; color: var(--amber); }
+  p { margin: 0 0 1rem; }
+
+  nav { display: flex; justify-content: space-between; align-items: center; padding-top: 1.25rem; padding-bottom: 1.25rem; }
+  .brand { display: flex; align-items: center; gap: .6rem; font-weight: 700; font-size: 1.25rem; }
+  .brand img { width: 40px; height: 40px; border-radius: 9px; border: 1px solid #ffffff22; }
+  .langs button { background: none; border: 1px solid #ffffff33; color: var(--muted); font: inherit; font-size: .85rem; padding: .3rem .7rem; border-radius: 99px; cursor: pointer; }
+  .langs button[aria-pressed="true"] { background: var(--cream); color: var(--navy); border-color: var(--cream); }
+
+  .hero { display: grid; grid-template-columns: 1.2fr .8fr; gap: 3rem; align-items: center; padding-top: 2rem; padding-bottom: 4rem; }
+  .lead { font-size: 1.25rem; color: var(--muted); max-width: 32rem; }
+  .badge { display: inline-block; background: var(--amber); color: var(--navy); font-weight: 700; padding: .6rem 1.2rem; border-radius: 99px; }
+  .phone { margin: 0; justify-self: center; width: 100%; max-width: 290px; }
+  .phone img, .shots img { display: block; width: 100%; height: auto; border-radius: 13% / 6%; border: 6px solid #05070f; box-shadow: 0 20px 50px #0007; }
+
+  .band { background: var(--deep); padding: 4rem 0; }
+  .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-top: 2rem; }
+  .shots figure { margin: 0; text-align: center; }
+  .shots figcaption { margin-top: .9rem; font-size: .95rem; color: var(--muted); }
+
+  .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; padding-top: 4rem; padding-bottom: 4rem; }
+  .features > div { background: #ffffff0d; border-radius: 18px; padding: 1.5rem; }
+  .features p { margin: 0; font-size: 1rem; color: var(--muted); }
+
+  .contact { text-align: center; }
+  footer { padding-top: 2rem; padding-bottom: 3rem; text-align: center; font-size: .85rem; color: var(--muted); }
+
+  @media (max-width: 800px) {
+    .hero { grid-template-columns: 1fr; text-align: center; }
+    .lead { margin-left: auto; margin-right: auto; }
+    .shots { grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+    .features { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="wrap">
+  <div class="brand"><img src="img/icon.png" alt="">Jarful</div>
+  <div class="langs" role="group" aria-label="Sprache / Language">
+    <button type="button" data-set="de" aria-pressed="true">DE</button>
+    <button type="button" data-set="en" aria-pressed="false">EN</button>
+  </div>
+</nav>
+
+<main>
+  <header class="wrap hero">
+    <div>
+      <h1 lang="de">Die kleinen Momente. Einfach einsprechen.</h1>
+      <h1 lang="en">The little moments. Just say them.</h1>
+      <p class="lead" lang="de">Jarful ist das Tagebuch für Eltern, das in wenigen Sekunden gefüllt ist: Mikrofon antippen, erzählen, fertig.</p>
+      <p class="lead" lang="en">Jarful is a journal for parents that takes seconds: tap the microphone, talk, done.</p>
+      <p><span class="badge" lang="de">Bald im App Store</span><span class="badge" lang="en">Coming soon to the App Store</span></p>
+    </div>
+    <figure class="phone">
+      <img lang="de" src="img/de-record.jpg" width="660" height="1434" alt="Sprachaufnahme zur Frage des Tages">
+      <img lang="en" src="img/en-record.jpg" width="660" height="1434" alt="Voice recording for the question of the day">
+    </figure>
+  </header>
+
+  <section class="band">
+    <div class="wrap">
+      <h2 lang="de">So sieht es aus</h2>
+      <h2 lang="en">A look inside</h2>
+      <div class="shots">
+        <figure>
+          <img lang="de" src="img/de-timeline.jpg" width="660" height="1434" loading="lazy" alt="Zeitleiste mit Fotos und Notizen">
+          <img lang="en" src="img/en-timeline.jpg" width="660" height="1434" loading="lazy" alt="Timeline with photos and notes">
+          <figcaption><span lang="de">Eine Zeitleiste für jedes Kind</span><span lang="en">A timeline for each child</span></figcaption>
+        </figure>
+        <figure>
+          <img lang="de" src="img/de-quotes.jpg" width="660" height="1434" loading="lazy" alt="Gesammelte Kindersprüche eines Tages">
+          <img lang="en" src="img/en-quotes.jpg" width="660" height="1434" loading="lazy" alt="Funny quotes saved on one day">
+          <figcaption><span lang="de">Kindermund festhalten</span><span lang="en">Keep the funny things they say</span></figcaption>
+        </figure>
+        <figure>
+          <img lang="de" src="img/de-letter.jpg" width="660" height="1434" loading="lazy" alt="Geburtstagsbrief zum 4. Geburtstag">
+          <img lang="en" src="img/en-letter.jpg" width="660" height="1434" loading="lazy" alt="Birthday letter that can be sealed until the 18th birthday">
+          <figcaption><span lang="de">Briefe, auch versiegelt bis zum 18.</span><span lang="en">Letters, sealed until 18 if you like</span></figcaption>
+        </figure>
+        <figure>
+          <img lang="de" src="img/de-calendar.jpg" width="660" height="1434" loading="lazy" alt="Kalender mit den Stimmungen der Tage">
+          <img lang="en" src="img/en-calendar.jpg" width="660" height="1434" loading="lazy" alt="Calendar showing the mood of each day">
+          <figcaption><span lang="de">Kalender mit Stimmungen</span><span lang="en">A calendar of moods</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap features">
+    <div>
+      <h3 lang="de">Sprechen statt tippen</h3><h3 lang="en">Talk instead of type</h3>
+      <p lang="de">Deine Aufnahme wird direkt auf deinem iPhone in Text umgewandelt und bleibt zum Anhören erhalten.</p>
+      <p lang="en">Your recording is turned into text right on your iPhone, and you can play it back any time.</p>
+    </div>
+    <div>
+      <h3 lang="de">Privat</h3><h3 lang="en">Private</h3>
+      <p lang="de">Kein Konto, keine Werbung, kein Tracking. Wir haben keinen Server für dein Tagebuch. iCloud-Sync nur, wenn du ihn einschaltest.</p>
+      <p lang="en">No account, no ads, no tracking. We have no server for your journal. iCloud sync only if you turn it on.</p>
+    </div>
+    <div>
+      <h3 lang="de">Es bleibt deins</h3><h3 lang="en">It stays yours</h3>
+      <p lang="de">Jederzeit als ZIP exportieren. 7 Tage kostenlos testen, danach Abo für neue Einträge. Lesen und Exportieren bleiben kostenlos.</p>
+      <p lang="en">Export as a ZIP any time. Free for 7 days, then a subscription for new entries. Reading and exporting stay free.</p>
+    </div>
+  </section>
+
+  <section class="band contact" id="contact">
+    <div class="wrap">
+      <h2 lang="de">Kontakt</h2>
+      <h2 lang="en">Contact</h2>
+      <p lang="de">Fragen oder Ideen? Schreib uns.</p>
+      <p lang="en">Questions or ideas? Write to us.</p>
+      <p><strong><a href="mailto:info@jarful.de">info@jarful.de</a></strong></p>
+      <p>Nigar Gurbanova</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>
+    <a href="privacy-policy.html"><span lang="de">Datenschutzerklärung (Englisch)</span><span lang="en">Privacy policy</span></a> ·
+    <a href="privacy-choices.html"><span lang="de">Datenschutzoptionen (Englisch)</span><span lang="en">Your privacy choices</span></a>
+  </p>
+  <p lang="de">Die gezeigten Einträge sind Beispiele, die Kinderfotos KI-generiert.</p>
+  <p lang="en">The entries shown are examples; the photos of children are AI-generated.</p>
+</footer>
+
+<script>
+  const buttons = document.querySelectorAll('[data-set]');
+  function setLang(lang) {
+    document.documentElement.lang = lang;
+    document.title = lang === 'de' ? 'Jarful: Baby- & Kindertagebuch' : 'Jarful: Baby & Kids Journal';
+    buttons.forEach(b => b.setAttribute('aria-pressed', b.dataset.set === lang));
+    try { history.replaceState(null, '', '?lang=' + lang); } catch (e) {} // blocked in some file previews
+  }
+  buttons.forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
+  const wanted = new URLSearchParams(location.search).get('lang') || navigator.language.slice(0, 2);
+  if (wanted !== 'de') setLang('en');
+</script>
+</body>
+</html>
